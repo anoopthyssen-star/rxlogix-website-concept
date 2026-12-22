@@ -1,0 +1,9 @@
+SAFETY SYSTEM REQUIREMENTS CHECKLIST
+Sample document
+
+1. Can a reviewer see the source of every AI suggestion?
+2. Does every report total trace back to its cases?
+3. Are missing details requested and returned in the same case?
+4. Is each submission acknowledged and recorded?
+5. Who validates each release, and what evidence do we receive?
+6. Can we export all our data in a documented format?
